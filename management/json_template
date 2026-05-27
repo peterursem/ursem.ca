@@ -1,13 +1,13 @@
 let images = []
 
-for (let i = 0; i < 31; i++) {
+for (let i = 0; i < 11; i++) {
     let fileName = i.toLocaleString('en-US', {
     minimumIntegerDigits: 2,
     useGrouping: false
      })
     
     let imgObj = {
-        url: "/2024/Motorcycle/"+fileName,
+        url: "/2025/Bike/"+fileName,
         tags: []
     };
         
@@ -15,11 +15,11 @@ for (let i = 0; i < 31; i++) {
 }
 
 let JSON = {
-    "title": "Nederland",
-    date: "August 2024",
-    numFavs: 10,
-    favs: [0,1,2,4,5,6,8,10,11,12,13,14,19,20,21,24,25,26,27,28,30],
-    imgs: images
+    "title": "Bike Photos",
+    "date": "2025",
+    "numFavs": 8,
+    "favs": [0,1,2,3,4,5,6,7,8,9,10],
+    "imgs": images
 };
 
 console.log(JSON);
