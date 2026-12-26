@@ -65,7 +65,7 @@ body {
 #work-title  {
     height: min-content;
     font-weight: bold;
-    font-size: calc(0.12 * var(--tile-size));
+    font-size: calc(0.10 * var(--tile-size));
     height: 1em;
     margin-block-end: 0.1em;
 }
