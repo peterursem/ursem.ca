@@ -2579,7 +2579,7 @@
                 }
             ]
         },
-                {
+        {
             "title": "BC Trip",
             "date": "June 2025",
             "numFavs": 8,
@@ -3090,6 +3090,687 @@
                 },
                 {
                     "url": "/2025/Bike/10",
+                    "tags": []
+                }
+            ]
+        },
+        {
+            "title": "Vancouver Island Trip",
+            "date": "2026",
+            "numFavs": 8,
+            "favs": [
+                7,
+                11,
+                13,
+                20,
+                23,
+                30,
+                39,
+                40,
+                58,
+                65,
+                66,
+                76,
+                83,
+                85,
+                87,
+                88,
+                91,
+                94,
+                124,
+                128,
+                130,
+                149,
+                156,
+                157
+            ],
+            "imgs": [
+                {
+                    "url": "/2026/VanIsland/000",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/001",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/002",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/003",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/004",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/005",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/006",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/007",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/008",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/009",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/010",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/011",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/012",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/013",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/014",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/015",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/016",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/017",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/018",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/019",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/020",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/021",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/022",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/023",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/024",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/025",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/026",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/027",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/028",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/029",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/030",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/031",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/032",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/033",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/034",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/035",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/036",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/037",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/038",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/039",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/040",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/041",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/042",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/043",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/044",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/045",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/046",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/047",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/048",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/049",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/050",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/051",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/052",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/053",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/054",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/055",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/056",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/057",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/058",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/059",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/060",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/061",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/062",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/063",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/064",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/065",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/066",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/067",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/068",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/069",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/070",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/071",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/072",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/073",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/074",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/075",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/076",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/077",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/078",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/079",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/080",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/081",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/082",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/083",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/084",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/085",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/086",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/087",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/088",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/089",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/090",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/091",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/092",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/093",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/094",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/095",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/096",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/097",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/098",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/099",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/100",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/101",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/102",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/103",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/104",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/105",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/106",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/107",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/108",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/109",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/110",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/111",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/112",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/113",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/114",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/115",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/116",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/117",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/118",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/119",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/120",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/121",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/122",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/123",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/124",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/125",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/126",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/127",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/128",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/129",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/130",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/131",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/132",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/133",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/134",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/135",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/136",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/137",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/138",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/139",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/140",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/141",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/142",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/143",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/144",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/145",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/146",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/147",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/148",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/149",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/150",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/151",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/152",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/153",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/154",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/155",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/156",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/157",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/158",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/159",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/160",
+                    "tags": []
+                },
+                {
+                    "url": "/2026/VanIsland/161",
                     "tags": []
                 }
             ]
