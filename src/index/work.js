@@ -9,7 +9,7 @@ function load(src) {
 	});
 }
 
-function setThemeColor(color) {
+function setThemeColor(colour) {
   let meta = document.querySelector('meta[name="theme-color"]');
   
   if (!meta) {
@@ -18,7 +18,8 @@ function setThemeColor(color) {
     document.head.appendChild(meta);
   }
   
-  meta.setAttribute("content", color);
+  document.documentElement.style.backgroundColor = colour;
+  meta.setAttribute("content", colour);
 }
 
 document.addEventListener("DOMContentLoaded", () => {
