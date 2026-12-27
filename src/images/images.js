@@ -42,18 +42,22 @@ function setupPage() {
         .then(data => {
             data.content.reverse().forEach((collectionData) => {
                 new Collection(collectionData);
-            })})
+            });
+        })
         .then(() => {
             nextCollection();
-            document.body.addEventListener("scroll", handleScroll);
+            window.addEventListener("scroll", handleScroll, { passive: true });
         });
 }
 
 setupPage();
 
 function handleScroll() {
-    if(document.body.scrollTop + window.innerHeight > document.body.scrollHeight - BOTTOM_SCROLL_TRIGGER_PX) {
+    const scrollTop = window.scrollY || document.documentElement.scrollTop;
+    const scrollHeight = document.documentElement.scrollHeight;
+
+    if (scrollTop + window.innerHeight > scrollHeight - BOTTOM_SCROLL_TRIGGER_PX) {
         nextCollection();
-        document.body.removeEventListener("scroll", handleScroll);
+        window.removeEventListener("scroll", handleScroll);
     }
 }

@@ -1,7 +1,11 @@
 @import "../style.css";
 
-body {
-    scroll-snap-type: y mandatory; 
+
+html {
+	height: 100%;
+	overflow: scroll;
+	scroll-behavior: smooth;
+	scroll-snap-type: y mandatory;
 }
 
 #cover {
