@@ -10,7 +10,6 @@ function load(src) {
 }
 
 document.addEventListener("DOMContentLoaded", () => {
-    const scroller = document.getElementById('scrollbar');
     const steps = Array.from(document.querySelectorAll('.work-step'));
     const bg = document.getElementById('work-bg');
     const title = document.getElementById('work-title');
@@ -54,8 +53,7 @@ document.addEventListener("DOMContentLoaded", () => {
     }
 
     function updateActiveStep() {
-        const rect = scroller.getBoundingClientRect();
-        const centerY = rect.top + rect.height / 2;
+        const centerY = window.innerHeight / 2;
 
         let closest = steps[0];
         let minDistance = Infinity;
@@ -73,7 +71,7 @@ document.addEventListener("DOMContentLoaded", () => {
         activateStep(closest);
     }
 
-    scroller.addEventListener('scroll', () => {
+    window.addEventListener('scroll', () => {
         if (!ticking) {
             requestAnimationFrame(() => {
                 updateActiveStep();
@@ -83,6 +81,5 @@ document.addEventListener("DOMContentLoaded", () => {
         }
     }, { passive: true });
 
-    scroller.scrollTop = 0;
-    activateStep(steps[0]);
+    updateActiveStep();
 });
