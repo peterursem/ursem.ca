@@ -9,7 +9,7 @@ body {
 }
 
 #work {
-    --tile-size: min(70vh, 30vw);
+    --tile-size: min(70dvh, 30vw);
     
     position: relative;
     display: flex;
@@ -17,6 +17,7 @@ body {
     justify-content: space-evenly;
 
     height: 100vh;
+    height: 100dvh;
     scroll-snap-align: start; 
     
     transition: background-color 200ms linear;
@@ -103,25 +104,35 @@ body {
     position: absolute;
     display: flex;
     flex-direction: column;
-    justify-content: space-evenly;
+    justify-content: flex-start;
     align-items: center;
+    gap: 6dvh;
     
     top: 0;
     left: 0;
-    width: 100vw;
+    width: 100%;
     height: 100vh;
+    height: 100dvh;
 
     overflow-y: scroll;
     scroll-snap-type: y mandatory; 
     scroll-behavior: smooth;  
 }
 
+/* Reliable top/bottom scroll buffers across iOS Safari & Android Chrome */
+#scrollbar::before,
+#scrollbar::after {
+    content: "";
+    flex: 0 0 46dvh;
+}
+
 #scrollbar img {
     z-index: 1;
     width: 6vw;
     max-width: 6vw;
-    height: auto;
-    transform: translateY(-50%);
+    aspect-ratio: 1 / 1;
+    object-fit: contain;
+    flex-shrink: 0;
 }
 
 .work-step:first-child {
@@ -131,27 +142,26 @@ body {
 .work-step {
     scroll-snap-align: center;
     scroll-snap-stop: always;
-    margin-bottom: 6%;
-    margin-top: -2%;
+    margin: 0;
 }
 
 @media screen and (max-aspect-ratio: 1) {
     #scrollbar {
-        padding-block: 27vh !important;
-        height: 100vh !important;
+        gap: 10dvh;
     }
 
-    .work-step:first-child {
-        margin-top: 22vh !important;
+    #scrollbar img {
+        width: clamp(48px, 14vw, 72px);
+        max-width: none;
     }
 
     #work {
-        --tile-size: min(40vh, 80vw) !important;
+        --tile-size: min(36dvh, 80vw) !important;
     }
 
     #work-tile {
         left: calc(50vw - var(--tile-size) / 2) !important;
-        top: calc(25vh - var(--tile-size) / 2) !important;
+        top: calc(24dvh - var(--tile-size) / 2) !important;
     }
 }
 
