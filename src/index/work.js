@@ -9,6 +9,18 @@ function load(src) {
 	});
 }
 
+function setThemeColor(color) {
+  let meta = document.querySelector('meta[name="theme-color"]');
+  
+  if (!meta) {
+    meta = document.createElement("meta");
+    meta.name = "theme-color";
+    document.head.appendChild(meta);
+  }
+  
+  meta.setAttribute("content", color);
+}
+
 document.addEventListener("DOMContentLoaded", () => {
 	const work = document.getElementById('work');
 	const steps = Array.from(document.querySelectorAll('.work-step'));
@@ -35,14 +47,15 @@ document.addEventListener("DOMContentLoaded", () => {
 		if (dBg) {
 			load(dBg).then(() => {
 				if (activeStep === step) {
-					bg.style.backgroundColor = dColour || '#0e1015';
 					bg.style.backgroundImage = `url('${dBg}')`;
 				}
 			});
 		} else {
-			bg.style.backgroundColor = dColour || '#0e1015';
 			bg.style.backgroundImage = 'none';
 		}
+		bg.style.backgroundColor = dColour || '#0e1015';
+		setThemeColor(dColour || '#0e1015');
+
 		if (dTitle) title.textContent = dTitle;
 		if (dDate) date.textContent = dDate;
 		if (dText) text.textContent = dText;
