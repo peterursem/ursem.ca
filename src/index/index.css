@@ -11,13 +11,14 @@ html {
 }
 
 #work {
-    --tile-size: min(70dvh, 30vw);
+    --tile-size: clamp(280px, min(68dvh, 32vw), 580px);
+    --flower-size: clamp(48px, min(5.5vw, 9.5dvh), 92px);
 
     position: relative;
     display: block;
     height: auto;
 
-    transition: background-color 200ms linear;
+    transition: background-color 350ms ease;
 }
 
 #work-bg,
@@ -37,8 +38,9 @@ html {
 
     background-position: center;
     background-size: cover;
+    background-repeat: no-repeat;
 
-    transition: background-image 200ms linear;
+    transition: background-color 350ms ease, background-image 200ms linear;
 }
 
 #work-overlay {
@@ -56,11 +58,11 @@ html {
     width: var(--tile-size);
     height: var(--tile-size);
 
-    left: calc(25vw - var(--tile-size) / 2);
-    top: calc(50vh - var(--tile-size) / 2);
+    left: max(4vw, calc(50% - var(--tile-size) - clamp(64px, 6vw, 130px)));
+    top: calc(50dvh - var(--tile-size) / 2);
 
     padding: calc(var(--tile-size) * 0.15);
-    
+
     color: #1F305E;
     
     background-position: center;
@@ -73,32 +75,34 @@ html {
     pointer-events: all;
 }
 
-#work-title  {
-    height: min-content;
+#work-title {
+    height: auto;
+    line-height: 1.1;
     font-weight: bold;
-    font-size: calc(0.10 * var(--tile-size));
-    height: 1em;
-    margin-block-end: 0.1em;
+    font-size: clamp(22px, calc(0.095 * var(--tile-size)), 52px);
+    margin-block-end: 0.15em;
 }
 
 #work-date {
     font-style: italic;
-    font-size: calc(0.04 * var(--tile-size));
+    font-size: clamp(12px, calc(0.038 * var(--tile-size)), 20px);
 }
 
 #work-text {
     font-family: 'Roboto';
     margin-block-start: 0.67em;
-    font-size: min(calc(0.04 * var(--tile-size)), 1em);
+    font-size: clamp(13px, calc(0.036 * var(--tile-size)), 19px);
+    line-height: 1.45;
 }
 
 #work-cta {
+    pointer-events: all;
     font-family: 'Roboto';
     position: absolute;
     width: 60%;
-    height: 10%;
+    height: clamp(40px, 10%, 54px);
     left: 20%;
-    bottom: 5%;
+    bottom: 6%;
     color: #1F305E;
     background-color: transparent;
     border-color: #1F305E;
@@ -115,17 +119,29 @@ html {
     gap: 6dvh;
 
     width: 100%;
-    padding-top: calc(50dvh - 3vw);
-    padding-bottom: calc(50dvh - 3vw);
+    padding-top: calc(50dvh - var(--flower-size) / 2);
+    padding-bottom: calc(50dvh - var(--flower-size) / 2);
     overflow: visible;
 }
 
 #scrollbar img {
-    width: 6vw;
-    max-width: 6vw;
+    width: var(--flower-size);
+    max-width: none;
     aspect-ratio: 1 / 1;
     object-fit: contain;
     flex-shrink: 0;
+}
+
+.menu {
+    position: fixed;
+    left: 50%;
+    translate: -50%;
+    top: max(12px, env(safe-area-inset-top));
+    z-index: 50;
+    background-color: #00000066;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-radius: 20px;
 }
 
 .work-step {
@@ -148,16 +164,31 @@ html {
 
     #work {
         --tile-size: min(36dvh, 80vw) !important;
+        --flower-size: clamp(48px, 14vw, 72px);
     }
 
     #work-tile {
         left: calc(50vw - var(--tile-size) / 2) !important;
-        top: calc(24dvh - var(--tile-size) / 2) !important;
+        top: max(76px, calc(28dvh - var(--tile-size) / 2)) !important;
     }
 }
 
-@media screen and (min-aspect-ratio: 3/1) {
+@media screen and (min-aspect-ratio: 21/10) {
     #work-bg {
-        background-size: contain !important;
+        overflow: hidden;
+        background-size: 0 0;
+    }
+
+    #work-bg::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        margin-inline: auto;
+        width: min(92vw, 185dvh);
+        background-image: inherit;
+        background-position: center;
+        background-size: cover;
+        background-repeat: no-repeat;
+        transition: background-color 350ms ease;
     }
 }
