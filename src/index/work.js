@@ -23,7 +23,6 @@ function setThemeColor(colour) {
 }
 
 document.addEventListener("DOMContentLoaded", () => {
-	const work = document.getElementById('work');
 	const steps = Array.from(document.querySelectorAll('.work-step'));
 	const bg = document.getElementById('work-bg');
 	const title = document.getElementById('work-title');
